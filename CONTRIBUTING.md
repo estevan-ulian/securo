@@ -12,8 +12,9 @@ Thanks for your interest in contributing to Securo! This guide will help you get
 ## Development Workflow
 
 1. Create a branch from `main`: `git checkout -b feature/your-feature`
-2. Make your changes
-3. Run backend tests: `docker compose exec backend pytest`
+2. Install backend dev dependencies: `docker compose exec backend pip install -e ".[dev]"`
+3. Make your changes
+4. Run backend tests: `docker compose exec backend pytest`
 4. Run frontend lint: `cd frontend && npm run lint`
 5. Commit with a clear message (see below)
 6. Push your branch and open a Pull Request
